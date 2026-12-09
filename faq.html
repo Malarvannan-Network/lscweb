@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ – LSC Laptop Service Thanjavur</title>
+  <meta name="description" content="Common questions about laptop repair at LSC Laptop Service, Thanjavur: inspection charges, repair time, payment and data safety." />
+  <link rel="icon" href="Picture/logo.jpeg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css" />
+</head>
+<body data-page="faq" class="bg-white text-slate-800 antialiased">
+
+  <div id="site-header"></div>
+
+  <section class="page-hero">
+    <div class="max-w-6xl mx-auto px-5 py-14 text-center">
+      <h1 class="text-4xl font-extrabold text-slate-900 mb-3">Frequently Asked Questions</h1>
+      <p class="text-slate-600 max-w-2xl mx-auto">Quick answers to what customers usually ask us.</p>
+    </div>
+  </section>
+
+  <section class="py-16">
+    <div class="max-w-3xl mx-auto px-5">
+      <input id="faq-search" type="search" placeholder="Search questions (e.g. warranty, payment, time)…" class="form-input rounded-full mb-8" />
+
+      <div id="faq-list" class="space-y-3">
+        <details class="faq-item card p-5">
+          <summary class="flex justify-between items-center gap-4 font-semibold text-slate-900">Do you charge for checking my laptop?<span class="faq-chevron transition text-slate-400">▾</span></summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">Basic inspection and estimate are free. If you decide not to repair after a detailed chip-level diagnosis, a small diagnosis charge may apply. We tell you before starting.</p>
+        </details>
+        <details class="faq-item card p-5">
+          <summary class="flex justify-between items-center gap-4 font-semibold text-slate-900">How long does a repair take?<span class="faq-chevron transition text-slate-400">▾</span></summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">Software work, SSD/RAM upgrades, battery and keyboard replacements are usually done the same day. Screens are same day if the panel is in stock. Motherboard repairs usually take 1–3 days. We give you a time when we quote.</p>
+        </details>
+        <details class="faq-item card p-5">
+          <summary class="flex justify-between items-center gap-4 font-semibold text-slate-900">Can I get a price before bringing the laptop?<span class="faq-chevron transition text-slate-400">▾</span></summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">Yes. Send your laptop brand, model and problem (a photo helps) on WhatsApp and we'll reply with an approximate price. We confirm the final price after seeing the laptop.</p>
+        </details>
+        <details class="faq-item card p-5">
+          <summary class="flex justify-between items-center gap-4 font-semibold text-slate-900">Will my data be safe?<span class="faq-chevron transition text-slate-400">▾</span></summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">Screen, battery and keyboard repairs don't affect your files. We don't open your personal data. If a job needs Windows reinstalled, we tell you first and can back up your files.</p>
+        </details>
+        <details class="faq-item card p-5">
+          <summary class="flex justify-between items-center gap-4 font-semibold text-slate-900">What payment methods do you accept?<span class="faq-chevron transition text-slate-400">▾</span></summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">Cash and UPI (Google Pay, PhonePe, Paytm). You pay after the repair is done and tested.</p>
+        </details>
+        <details class="faq-item card p-5">
+          <summary class="flex justify-between items-center gap-4 font-semibold text-slate-900">Do you repair MacBooks?<span class="faq-chevron transition text-slate-400">▾</span></summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">Yes. We service MacBooks along with Dell, HP, Lenovo, ASUS, Acer, MSI and other brands. Message us your model for parts availability.</p>
+        </details>
+        <details class="faq-item card p-5">
+          <summary class="flex justify-between items-center gap-4 font-semibold text-slate-900">I spilled water on my laptop. What should I do?<span class="faq-chevron transition text-slate-400">▾</span></summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">Switch it off immediately, unplug the charger and don't try to turn it on again. Don't use a hair dryer. Bring it to us as soon as possible. The sooner it's cleaned, the better the chance of saving it.</p>
+        </details>
+        <details class="faq-item card p-5">
+          <summary class="flex justify-between items-center gap-4 font-semibold text-slate-900">Do you offer pickup in Thanjavur?<span class="faq-chevron transition text-slate-400">▾</span></summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">Message us on WhatsApp with your location. We'll let you know if pickup and drop can be arranged for your area.</p>
+        </details>
+      </div>
+
+      <p id="no-faq" class="hidden text-center text-slate-500 py-10">No matching questions. Ask us directly on WhatsApp.</p>
+
+      <div class="mt-12 card p-8 text-center bg-blue-50 border-blue-100">
+        <h2 class="font-bold text-slate-900 text-xl mb-2">Still have a question?</h2>
+        <p class="text-slate-600 text-sm mb-6">Ask us on WhatsApp. We usually reply within minutes during shop hours.</p>
+        <a href="contact.html" data-wa="Hi LSC, I have a question: " class="btn btn-wa"><i data-wa-icon></i>Contact Us on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="js/site.js"></script>
+  <script>
+    const faqItems = document.querySelectorAll('.faq-item');
+    document.getElementById('faq-search').addEventListener('input', e => {
+      const q = e.target.value.toLowerCase().trim();
+      let shown = 0;
+      faqItems.forEach(item => {
+        const ok = item.textContent.toLowerCase().includes(q);
+        item.classList.toggle('hidden', !ok);
+        if (ok) shown++;
+      });
+      document.getElementById('no-faq').classList.toggle('hidden', shown > 0);
+    });
+  </script>
+</body>
+</html>

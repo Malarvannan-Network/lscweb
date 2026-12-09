@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LSC Laptop Service – Laptop Repair Shop in Thanjavur</title>
+  <meta name="description" content="LSC Laptop Service, Someshwaram, Thanjavur. Laptop screen, battery, keyboard, motherboard repair, SSD &amp; RAM upgrades. Free inspection. WhatsApp us for a quick quote." />
+  <link rel="icon" href="Picture/logo.jpeg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css" />
+</head>
+<body data-page="home" class="bg-white text-slate-800 antialiased">
+
+  <div id="site-header"></div>
+
+  <!-- HERO -->
+  <section class="dark-hero">
+    <div class="max-w-6xl mx-auto px-5 pt-36 md:pt-44 pb-16 grid lg:grid-cols-12 gap-14 items-center">
+      <div class="lg:col-span-6">
+        <span class="inline-flex items-center gap-2 glass-card !rounded-full text-slate-200 text-xs font-semibold px-3.5 py-2 mb-7">
+          <span class="relative flex w-2 h-2"><span class="absolute inline-flex w-full h-full rounded-full bg-emerald-400 opacity-75 animate-ping"></span><span class="relative inline-flex w-2 h-2 rounded-full bg-emerald-400"></span></span>
+          Open today · Mon–Sat 9 AM – 7 PM
+        </span>
+        <h1 class="h-display mb-6">
+          Laptop not working?<br/>
+          <span class="grad-text">We'll fix it fast.</span>
+        </h1>
+        <p class="text-lg md:text-xl text-slate-300 leading-relaxed mb-9 max-w-xl">
+          Screen, battery, keyboard, charging and motherboard repairs, plus SSD &amp; RAM upgrades for every laptop brand, at our shop in Someshwaram, Thanjavur.
+        </p>
+        <div class="flex flex-wrap gap-3 mb-10">
+          <a href="contact.html" data-wa="Hi LSC Laptop Service, I need a quote for my laptop repair." class="btn btn-wa btn-lg"><i data-wa-icon></i>Get a Quote on WhatsApp</a>
+          <a href="#fix" class="btn btn-ghost btn-lg">What we fix</a>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="flex -space-x-2.5">
+            <span class="w-10 h-10 rounded-full ring-2 ring-[#060A14] bg-blue-500 text-white text-xs font-bold flex items-center justify-center">NC</span>
+            <span class="w-10 h-10 rounded-full ring-2 ring-[#060A14] bg-emerald-500 text-white text-xs font-bold flex items-center justify-center">SG</span>
+            <span class="w-10 h-10 rounded-full ring-2 ring-[#060A14] bg-violet-500 text-white text-xs font-bold flex items-center justify-center">SK</span>
+          </div>
+          <div class="text-sm leading-tight">
+            <div class="text-amber-300 tracking-wider">★★★★★</div>
+            <div class="text-slate-400"><strong class="text-white">5.0</strong> rating on Google</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- laptop care tips player (driven by js/care.js) -->
+      <div class="lg:col-span-6 hero-care">
+      <!-- shared drawings for the care tips -->
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <defs>
+          <filter id="care-blur" x="-30%" y="-300%" width="160%" height="700%"><feGaussianBlur stdDeviation="4"/></filter>
+          <filter id="care-soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="1.8"/></filter>
+          <filter id="care-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+
+          <linearGradient id="care-scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset=".55" stop-color="#312e81"/><stop offset="1" stop-color="#0b1026"/></linearGradient>
+          <linearGradient id="care-bezel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3445"/><stop offset="1" stop-color="#0d1118"/></linearGradient>
+          <linearGradient id="care-deck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e5e7eb"/><stop offset=".6" stop-color="#c3c8d0"/><stop offset="1" stop-color="#9aa1ab"/></linearGradient>
+          <linearGradient id="care-glare" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+          <linearGradient id="care-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2a1e"/><stop offset=".25" stop-color="#2a1d14"/><stop offset="1" stop-color="#0d0805"/></linearGradient>
+          <linearGradient id="care-mug" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b95a5"/><stop offset=".3" stop-color="#f8fafc"/><stop offset=".65" stop-color="#e2e8f0"/><stop offset="1" stop-color="#7c8696"/></linearGradient>
+          <radialGradient id="care-coffee" cx=".4" cy=".4" r=".7"><stop offset="0" stop-color="#9a6434"/><stop offset="1" stop-color="#3a1d0b"/></radialGradient>
+          <linearGradient id="care-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d7dce3"/><stop offset=".5" stop-color="#9aa3af"/><stop offset="1" stop-color="#6b7280"/></linearGradient>
+          <radialGradient id="care-platter" cx=".35" cy=".35" r=".8"><stop offset="0" stop-color="#f1f5f9"/><stop offset=".6" stop-color="#94a3b8"/><stop offset="1" stop-color="#475569"/></radialGradient>
+          <radialGradient id="care-red" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ff4d5e"/><stop offset="1" stop-color="#b80015"/></radialGradient>
+          <radialGradient id="care-green" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#34d27a"/><stop offset="1" stop-color="#0b7a3b"/></radialGradient>
+          <radialGradient id="care-hot" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff5a1f" stop-opacity=".85"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient>
+          <linearGradient id="care-pillow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#6d4fd1"/></linearGradient>
+          <linearGradient id="care-game" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset=".45" stop-color="#be185d"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
+          <linearGradient id="care-case" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#262d3a"/><stop offset="1" stop-color="#0b0f17"/></linearGradient>
+          <linearGradient id="care-dust" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9b89c"/><stop offset="1" stop-color="#8a7a62"/></linearGradient>
+
+          <!-- desk surface (place with y = top of desk) -->
+          <g id="care-desk">
+            <rect x="0" y="0" width="480" height="90" fill="url(#care-wood)"/>
+            <rect x="0" y="0" width="480" height="1.5" fill="#fff" opacity=".14"/>
+            <path d="M0 14 C120 10 260 18 480 12 M0 34 C150 30 300 38 480 31 M0 58 C140 54 320 62 480 55" stroke="#000" stroke-opacity=".25" stroke-width="1.2" fill="none"/>
+          </g>
+
+          <!-- laptop seen slightly from above; origin = middle of the hinge -->
+          <g id="care-lap">
+            <ellipse cx="0" cy="19" rx="120" ry="6" fill="#000" opacity=".6" filter="url(#care-blur)"/>
+            <rect x="-80" y="-106" width="160" height="102" rx="9" fill="url(#care-bezel)"/>
+            <rect x="-79.5" y="-105.5" width="159" height="101" rx="8.5" fill="none" stroke="#fff" stroke-opacity=".08"/>
+            <circle cy="-101.5" r="1.6" fill="#3b4658"/>
+            <rect x="-71" y="-97" width="142" height="85" rx="3" fill="url(#care-scr)"/>
+            <path d="M-71 -46 C-30 -66 22 -24 71 -54 V-12 H-71Z" fill="#38bdf8" opacity=".16"/>
+            <path d="M-71 -30 C-20 -48 32 -12 71 -34 V-12 H-71Z" fill="#a78bfa" opacity=".2"/>
+            <rect x="-71" y="-18" width="142" height="6" fill="#020617" opacity=".7"/>
+            <rect x="-6" y="-16.5" width="3" height="3" rx=".6" fill="#93c5fd"/><rect x="-1.5" y="-16.5" width="3" height="3" rx=".6" fill="#e2e8f0" opacity=".7"/><rect x="3" y="-16.5" width="3" height="3" rx=".6" fill="#fbbf24" opacity=".8"/>
+            <path d="M-71 -97 H-18 L-62 -12 H-71Z" fill="url(#care-glare)"/>
+            <rect x="-62" y="-5" width="124" height="3" rx="1.5" fill="#05070b"/>
+            <path d="M-102 -3 H102 L116 13 Q116 15 113 15 H-113 Q-116 15 -116 13 Z" fill="url(#care-deck)"/>
+            <path d="M-102 -3 H102" stroke="#fff" stroke-opacity=".7" stroke-width=".8"/>
+            <path d="M-80 0.6 H80 M-82 3.8 H82 M-84 7 H84" stroke="#1f2733" stroke-width="2.3" stroke-dasharray="7.2 1.5"/>
+            <rect x="-17" y="9.2" width="34" height="4.3" rx="1.2" fill="#8d949e" opacity=".55"/>
+            <path d="M-113 15 H113 Q112 18 108 18 H-108 Q-112 18 -113 15Z" fill="#6b7280"/>
+          </g>
+
+          <!-- a curved fan blade set (7 blades) inside a r=30 invisible circle so it spins on centre -->
+          <path id="care-blade" d="M0 -5 C7 -9 12 -19 6 -26 C1 -24 -3 -15 0 -5Z"/>
+          <g id="care-blades">
+            <circle r="30" fill="transparent"/>
+            <use href="#care-blade"/><use href="#care-blade" transform="rotate(51.4)"/><use href="#care-blade" transform="rotate(102.8)"/><use href="#care-blade" transform="rotate(154.3)"/><use href="#care-blade" transform="rotate(205.7)"/><use href="#care-blade" transform="rotate(257.1)"/><use href="#care-blade" transform="rotate(308.6)"/>
+          </g>
+
+          <g id="care-x"><circle r="26" fill="url(#care-red)"/><circle r="24.5" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2"/><path d="M-9 -9 L9 9 M9 -9 L-9 9" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g>
+          <g id="care-ok"><circle r="26" fill="url(#care-green)"/><circle r="24.5" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2"/><path d="M-11 0 L-3 8 L12 -8" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+        </defs>
+      </svg>
+      <div class="care" data-care>
+        <div class="care-stage">
+          <div class="care-segs" aria-hidden="true">
+            <span class="care-seg"><i></i></span><span class="care-seg"><i></i></span><span class="care-seg"><i></i></span><span class="care-seg"><i></i></span><span class="care-seg"><i></i></span><span class="care-seg"><i></i></span><span class="care-seg"><i></i></span>
+          </div>
+
+          <!-- TIP 1: coffee -->
+          <div class="care-scene" aria-hidden="true">
+            <svg class="care-art" viewBox="0 0 480 270" role="img" aria-label="A coffee mug tips over and spills onto a laptop keyboard">
+              <use href="#care-desk" y="219"/>
+              <g transform="translate(200 200) scale(1.15)">
+                <use href="#care-lap"/>
+                <g class="c-glitch">
+                  <rect x="-71" y="-97" width="142" height="85" rx="3" fill="#E3001B" opacity=".85"/>
+                  <path d="M-71 -80 H71 M-71 -62 H71 M-71 -41 H71 M-71 -27 H71" stroke="#fff" stroke-opacity=".5" stroke-width="2.5"/>
+                </g>
+              </g>
+              <g transform="translate(232 213)">
+                <g class="c-puddle">
+                  <ellipse rx="48" ry="6.5" fill="url(#care-coffee)"/>
+                  <ellipse cx="-14" cy="-2" rx="16" ry="1.6" fill="#fff" opacity=".28"/>
+                </g>
+              </g>
+              <g transform="translate(298 180)">
+                <path class="c-drop" style="--i:0" d="M0 -8 C4 -3 5.5 1 5.5 3 A5.5 5.5 0 0 1 -5.5 3 C-5.5 1 -4 -3 0 -8Z" fill="#5a3214"/>
+                <path class="c-drop" style="--i:1" d="M0 -7 C3.5 -3 4.5 0 4.5 2 A4.5 4.5 0 0 1 -4.5 2 C-4.5 0 -3.5 -3 0 -7Z" fill="#6b3d1a"/>
+                <path class="c-drop" style="--i:2" d="M0 -9 C5 -3 6.5 1 6.5 3.5 A6.5 6.5 0 0 1 -6.5 3.5 C-6.5 1 -5 -3 0 -9Z" fill="#5a3214"/>
+                <path class="c-drop" style="--i:3" d="M0 -7 C3.5 -3 4.5 0 4.5 2 A4.5 4.5 0 0 1 -4.5 2 C-4.5 0 -3.5 -3 0 -7Z" fill="#6b3d1a"/>
+              </g>
+              <ellipse cx="372" cy="221" rx="34" ry="4" fill="#000" opacity=".5" filter="url(#care-soft)"/>
+              <g transform="translate(372 219)">
+                <g class="c-cup">
+                  <path d="M24 -48 q20 0 20 15 q0 15 -22 17" fill="none" stroke="#9aa3b0" stroke-width="8" stroke-linecap="round"/>
+                  <path d="M24 -48 q20 0 20 15 q0 15 -22 17" fill="none" stroke="#eef2f7" stroke-width="4.5" stroke-linecap="round"/>
+                  <path d="M-26 -60 h52 l-4 53 q-1 7 -8 7 h-28 q-7 0 -8 -7z" fill="url(#care-mug)"/>
+                  <ellipse cy="-60" rx="26" ry="5.6" fill="#f1f5f9"/>
+                  <ellipse cy="-59.4" rx="22.5" ry="4.2" fill="url(#care-coffee)"/>
+                  <rect x="-17" y="-52" width="4" height="42" rx="2" fill="#fff" opacity=".55"/>
+                  <g class="c-steam" filter="url(#care-soft)" stroke="#e2e8f0" stroke-opacity=".7" stroke-width="3.5" fill="none" stroke-linecap="round">
+                    <path d="M-8 -70 q-6 -10 0 -20 q6 -10 0 -20"/><path d="M7 -70 q-6 -9 0 -17 q6 -9 0 -17"/>
+                  </g>
+                </g>
+              </g>
+              <g transform="translate(420 62)"><g class="mark" style="--d:3.1s"><use href="#care-x"/></g></g>
+            </svg>
+            <div class="care-cap">
+              <span class="care-num">Tip 1</span>
+              <h3>Keep coffee &amp; water away</h3>
+              <p lang="ta">காபி, தண்ணீரை லேப்டாப் அருகில் வைக்காதீர்கள்</p>
+            </div>
+          </div>
+
+          <!-- TIP 2: bed / pillow heat -->
+          <div class="care-scene" aria-hidden="true">
+            <svg class="care-art" viewBox="0 0 480 270" role="img" aria-label="A laptop sinking into a soft pillow overheats">
+              <ellipse cx="240" cy="262" rx="150" ry="8" fill="#000" opacity=".55" filter="url(#care-blur)"/>
+              <path d="M104 230 Q88 202 140 196 H340 Q392 202 376 230 Q392 258 340 262 H140 Q88 258 104 230Z" fill="url(#care-pillow)"/>
+              <path d="M140 196 H340 Q392 202 376 230" stroke="#ddd6fe" stroke-opacity=".7" stroke-width="2" fill="none"/>
+              <path d="M128 230 Q240 240 352 230" stroke="#5b3fbf" stroke-opacity=".55" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+              <circle cx="170" cy="244" r="2.4" fill="#5b3fbf" opacity=".6"/><circle cx="240" cy="248" r="2.4" fill="#5b3fbf" opacity=".6"/><circle cx="310" cy="244" r="2.4" fill="#5b3fbf" opacity=".6"/>
+              <ellipse class="c-glowin" cx="240" cy="218" rx="130" ry="20" fill="url(#care-hot)"/>
+              <g transform="translate(240 204) scale(1.05)"><use href="#care-lap"/></g>
+              <path d="M112 214 Q150 206 160 222 M368 214 Q330 206 320 222" stroke="#8b6cf0" stroke-width="10" stroke-linecap="round" fill="none"/>
+              <g filter="url(#care-soft)" stroke-width="5" fill="none" stroke-linecap="round">
+                <g transform="translate(128 196)"><path class="c-heat" style="--d:.6s" d="M0 0 q-7 -10 0 -20 q7 -10 0 -20 q-7 -10 0 -20" stroke="#fb923c"/></g>
+                <g transform="translate(352 196)"><path class="c-heat" style="--d:1s" d="M0 0 q-7 -10 0 -20 q7 -10 0 -20 q-7 -10 0 -20" stroke="#fb923c"/></g>
+                <g transform="translate(240 84)"><path class="c-heat" style="--d:1.4s" d="M0 0 q-7 -10 0 -20 q7 -10 0 -20 q-7 -10 0 -20" stroke="#f87171"/></g>
+              </g>
+              <g transform="translate(428 150)">
+                <rect x="-10" y="-82" width="20" height="100" rx="10" fill="#e2e8f0" opacity=".9"/>
+                <rect x="-10" y="-82" width="20" height="100" rx="10" fill="none" stroke="#fff" stroke-opacity=".6"/>
+                <path d="M10 -64 h-6 M10 -48 h-6 M10 -32 h-6 M10 -16 h-6 M10 0 h-6" stroke="#64748b" stroke-width="1.5"/>
+                <rect class="c-merc" x="-4" y="-74" width="8" height="86" rx="4" fill="url(#care-red)"/>
+                <circle cy="24" r="16" fill="url(#care-red)"/>
+                <circle cx="-5" cy="19" r="4" fill="#fff" opacity=".4"/>
+              </g>
+              <g transform="translate(60 62)"><g class="mark" style="--d:3.2s"><use href="#care-x"/></g></g>
+            </svg>
+            <div class="care-cap">
+              <span class="care-num">Tip 2</span>
+              <h3>Don't use it on a bed or pillow</h3>
+              <p lang="ta">படுக்கை, தலையணை மேல் வைத்தால் லேப்டாப் அதிகமாக சூடாகும்</p>
+            </div>
+          </div>
+
+          <!-- TIP 3: lift from the base -->
+          <div class="care-scene" aria-hidden="true">
+            <svg class="care-art" viewBox="0 0 480 270" role="img" aria-label="Lifting a laptop by its screen cracks it; lift it from the base instead">
+              <use href="#care-desk" y="228"/>
+              <g class="pA">
+                <g transform="translate(240 210) scale(1.1)"><g class="c-wobble"><use href="#care-lap"/></g></g>
+                <g class="c-crack" stroke-linecap="round" fill="none">
+                  <path d="M252 112 l-14 22 l12 10 l-18 26 M238 134 l-24 -7 M250 144 l22 8 M232 170 l-10 16" stroke="#000" stroke-opacity=".5" stroke-width="4"/>
+                  <path d="M252 112 l-14 22 l12 10 l-18 26 M238 134 l-24 -7 M250 144 l22 8 M232 170 l-10 16" stroke="#fff" stroke-width="2"/>
+                </g>
+                <g transform="translate(240 90)"><path class="c-pull" d="M0 0 V-44 M-14 -30 L0 -44 L14 -30" stroke="#ff3b4e" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+                <g transform="translate(420 62)"><g class="mark" style="--d:2s"><use href="#care-x"/></g></g>
+              </g>
+              <g class="pB">
+                <g class="c-lift">
+                  <g transform="translate(240 210) scale(1.1)"><use href="#care-lap"/></g>
+                  <path d="M118 262 V236 M108 246 L118 236 L128 246 M362 262 V236 M352 246 L362 236 L372 246" stroke="#22c55e" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(420 62)"><g class="mark" style="--d:4.4s"><use href="#care-ok"/></g></g>
+              </g>
+            </svg>
+            <div class="care-cap">
+              <span class="care-num">Tip 3</span>
+              <h3>Lift from the base, not the screen</h3>
+              <p lang="ta">திரையைப் பிடித்து தூக்கினால் டிஸ்ப்ளே, ஹிஞ்ச் உடையும்</p>
+            </div>
+          </div>
+
+          <!-- TIP 4: original charger -->
+          <div class="care-scene" aria-hidden="true">
+            <svg class="care-art" viewBox="0 0 480 270" role="img" aria-label="A cheap local charger sparks and smokes; the original charger charges the battery safely">
+              <use href="#care-desk" y="222"/>
+              <g transform="translate(270 205) scale(1.05)"><use href="#care-lap"/></g>
+              <path d="M152 214 C126 214 126 240 104 240" stroke="#111827" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <rect x="146" y="209" width="9" height="9" rx="2" fill="#374151"/>
+              <g transform="translate(270 148)">
+                <rect x="-30" y="-15" width="54" height="30" rx="5" fill="none" stroke="#fff" stroke-width="3"/>
+                <rect x="25" y="-7" width="6" height="14" rx="2" fill="#fff"/>
+              </g>
+              <ellipse cx="69" cy="258" rx="40" ry="4" fill="#000" opacity=".55" filter="url(#care-soft)"/>
+              <g class="pA">
+                <rect x="34" y="226" width="70" height="32" rx="8" fill="#9ca3af"/>
+                <rect x="34" y="226" width="70" height="12" rx="6" fill="#fff" opacity=".35"/>
+                <text x="69" y="250" text-anchor="middle" font-size="18" font-weight="800" fill="#b45309" font-family="sans-serif">?</text>
+                <g filter="url(#care-soft)" fill="#94a3b8">
+                  <circle class="c-heat" style="--d:.8s" cx="56" cy="214" r="9"/>
+                  <circle class="c-heat" style="--d:1.3s" cx="80" cy="210" r="11"/>
+                </g>
+                <path class="c-spark" d="M24 214 l10 8 l-8 4 l12 10" stroke="#facc15" stroke-width="3" fill="none" stroke-linejoin="round" filter="url(#care-glow)"/>
+                <path class="c-spark" d="M114 214 l-10 8 l8 4 l-12 10" stroke="#fb7185" stroke-width="3" fill="none" stroke-linejoin="round" filter="url(#care-glow)"/>
+                <rect class="c-blink" x="245" y="138" width="10" height="20" rx="2" fill="#E3001B"/>
+                <g transform="translate(420 62)"><g class="mark" style="--d:2.4s"><use href="#care-x"/></g></g>
+              </g>
+              <g class="pB">
+                <rect x="34" y="226" width="70" height="32" rx="8" fill="#111827" stroke="#2b3445" stroke-width="1.5"/>
+                <rect x="36" y="228" width="66" height="8" rx="4" fill="#fff" opacity=".08"/>
+                <circle cx="94" cy="234" r="3.5" fill="#22c55e" filter="url(#care-glow)"/>
+                <text x="64" y="249" text-anchor="middle" font-size="9.5" font-weight="700" fill="#cbd5e1" letter-spacing=".5" font-family="sans-serif">ORIGINAL</text>
+                <rect class="c-fill" x="245" y="138" width="44" height="20" rx="2" fill="#22c55e"/>
+                <path d="M270 140 l-7 9 h6 l-3 8 l9 -11 h-6 z" fill="#fff"/>
+                <g transform="translate(420 62)"><g class="mark" style="--d:4.6s"><use href="#care-ok"/></g></g>
+              </g>
+            </svg>
+            <div class="care-cap">
+              <span class="care-num">Tip 4</span>
+              <h3>Use only the original charger</h3>
+              <p lang="ta">லோக்கல் சார்ஜர் பேட்டரியையும் மதர்போர்டையும் கெடுக்கும்</p>
+            </div>
+          </div>
+
+          <!-- TIP 5: yearly cleaning -->
+          <div class="care-scene" aria-hidden="true">
+            <svg class="care-art" viewBox="0 0 480 270" role="img" aria-label="Dust clogs a laptop cooling fan; cleaning blows it away and the fan spins freely">
+              <use href="#care-desk" y="228"/>
+              <g transform="translate(240 210) scale(1.1)"><use href="#care-lap"/></g>
+              <g transform="translate(240 148)">
+                <rect x="-40" y="-40" width="80" height="80" rx="14" fill="#0b0f17" stroke="#3b4658" stroke-width="2"/>
+                <circle cx="-31" cy="-31" r="2.5" fill="#64748b"/><circle cx="31" cy="-31" r="2.5" fill="#64748b"/><circle cx="-31" cy="31" r="2.5" fill="#64748b"/><circle cx="31" cy="31" r="2.5" fill="#64748b"/>
+                <circle r="33" fill="#05070b" stroke="#1f2733" stroke-width="2"/>
+                <g class="c-fan" fill="#a5b4c8"><use href="#care-blades"/></g>
+                <circle r="9" fill="#1f2733" stroke="#64748b" stroke-width="1.5"/>
+                <circle r="3" fill="#94a3b8"/>
+              </g>
+              <g fill="url(#care-dust)" filter="url(#care-soft)">
+                <circle class="c-dust" style="--d:.3s" cx="150" cy="210" r="7"/>
+                <circle class="c-dust" style="--d:.6s" cx="178" cy="215" r="5"/>
+                <circle class="c-dust" style="--d:.9s" cx="206" cy="211" r="8"/>
+                <circle class="c-dust" style="--d:1.1s" cx="272" cy="214" r="6"/>
+                <circle class="c-dust" style="--d:1.3s" cx="304" cy="210" r="7"/>
+                <circle class="c-dust" style="--d:1.5s" cx="332" cy="215" r="5"/>
+                <circle class="c-dust" style="--d:1.7s" cx="214" cy="126" r="7"/>
+                <circle class="c-dust" style="--d:1.9s" cx="266" cy="132" r="8"/>
+                <circle class="c-dust" style="--d:2.1s" cx="226" cy="168" r="6"/>
+                <circle class="c-dust" style="--d:2.3s" cx="258" cy="162" r="7"/>
+                <circle class="c-dust" style="--d:2.4s" cx="240" cy="146" r="9"/>
+              </g>
+              <g class="c-air" stroke="#bfdbfe" stroke-opacity=".8" stroke-width="5" fill="none" stroke-linecap="round" filter="url(#care-soft)">
+                <path d="M60 130 q40 -10 80 0"/><path d="M40 154 q50 -12 100 0"/><path d="M60 178 q40 -10 80 0"/>
+              </g>
+              <g transform="translate(420 62)"><g class="mark" style="--d:4s"><use href="#care-ok"/></g></g>
+            </svg>
+            <div class="care-cap">
+              <span class="care-num">Tip 5</span>
+              <h3>Get it cleaned once a year</h3>
+              <p lang="ta">வருடம் ஒருமுறை சர்வீஸ் செய்தால் சூடு குறையும், வேகம் கூடும்</p>
+              <a href="contact.html" data-wa="Hi LSC, I want to book a laptop cleaning service." class="btn btn-wa btn-sm care-cta"><i data-wa-icon></i>Book cleaning on WhatsApp</a>
+            </div>
+          </div>
+
+          <!-- TIP 6: gaming PC -->
+          <div class="care-scene" aria-hidden="true">
+            <svg class="care-art" viewBox="0 0 480 270" role="img" aria-label="A dusty gaming PC runs hot and lags; after cleaning its RGB fans spin fast and the game runs smoothly">
+              <use href="#care-desk" y="246"/>
+              <ellipse cx="220" cy="248" rx="80" ry="5" fill="#000" opacity=".6" filter="url(#care-blur)"/>
+              <!-- tower -->
+              <rect x="150" y="26" width="140" height="216" rx="10" fill="url(#care-case)" stroke="#3b4658" stroke-width="1.5"/>
+              <rect x="158" y="240" width="18" height="6" rx="2" fill="#111827"/><rect x="264" y="240" width="18" height="6" rx="2" fill="#111827"/>
+              <rect x="160" y="36" width="120" height="196" rx="6" fill="#06080d" stroke="#2b3445"/>
+              <rect x="168" y="44" width="104" height="180" rx="3" fill="#10151f"/>
+              <!-- RAM -->
+              <rect x="256" y="62" width="6" height="56" rx="1.5" fill="#1f2937"/><rect x="265" y="62" width="6" height="56" rx="1.5" fill="#1f2937"/>
+              <g filter="url(#care-glow)"><rect class="c-rgb" x="256" y="60" width="15" height="4" rx="2" fill="#a855f7"/></g>
+              <!-- CPU cooler fan -->
+              <g transform="translate(214 92)">
+                <rect x="-30" y="-30" width="60" height="60" rx="8" fill="#0b0f17" stroke="#2b3445"/>
+                <g filter="url(#care-glow)"><circle class="c-rgb" r="26" fill="none" stroke="#FF3EA5" stroke-width="3"/></g>
+                <g class="c-gfan" fill="#4b5563"><use href="#care-blades" transform="scale(.82)"/></g>
+                <circle r="6" fill="#1f2937" stroke="#4b5563"/>
+              </g>
+              <!-- GPU -->
+              <rect x="172" y="140" width="98" height="24" rx="3" fill="#1f2937" stroke="#374151"/>
+              <rect x="176" y="144" width="60" height="4" rx="1" fill="#4b5563"/>
+              <g filter="url(#care-glow)"><rect class="c-rgb" style="animation-delay:-.6s" x="176" y="159" width="90" height="2.5" rx="1" fill="#3EC1FF"/></g>
+              <!-- bottom intake fan -->
+              <g transform="translate(220 196)">
+                <g filter="url(#care-glow)"><circle class="c-rgb" style="animation-delay:-1.2s" r="22" fill="none" stroke="#3EC1FF" stroke-width="3"/></g>
+                <g class="c-gfan" fill="#4b5563"><use href="#care-blades" transform="scale(.7)"/></g>
+                <circle r="5" fill="#1f2937" stroke="#4b5563"/>
+              </g>
+              <path d="M160 36 H214 L170 232 H160Z" fill="url(#care-glare)"/>
+              <g fill="url(#care-dust)" filter="url(#care-soft)">
+                <circle class="c-dust" style="--d:.3s" cx="196" cy="74" r="6"/>
+                <circle class="c-dust" style="--d:.6s" cx="232" cy="104" r="7"/>
+                <circle class="c-dust" style="--d:.9s" cx="190" cy="152" r="5"/>
+                <circle class="c-dust" style="--d:1.2s" cx="250" cy="150" r="6"/>
+                <circle class="c-dust" style="--d:1.5s" cx="210" cy="200" r="7"/>
+                <circle class="c-dust" style="--d:1.8s" cx="234" cy="190" r="5"/>
+              </g>
+              <!-- monitor -->
+              <rect x="372" y="170" width="12" height="40" fill="#1f2937"/>
+              <path d="M350 246 L356 238 H400 L406 246Z" fill="#2b3445"/>
+              <rect x="372" y="206" width="12" height="34" fill="#1f2937"/>
+              <rect x="316" y="84" width="140" height="90" rx="6" fill="url(#care-bezel)"/>
+              <rect x="322" y="90" width="128" height="76" rx="2" fill="url(#care-game)"/>
+              <path d="M322 166 L350 132 L368 148 L394 116 L422 146 L450 128 V166Z" fill="#0f0a23"/>
+              <circle cx="414" cy="108" r="9" fill="#fde68a" opacity=".85"/>
+              <rect x="326" y="94" width="58" height="22" rx="3" fill="#000" opacity=".55"/>
+              <path d="M322 90 H372 L340 166 H322Z" fill="url(#care-glare)"/>
+              <g class="pA">
+                <g filter="url(#care-soft)" stroke-width="5" fill="none" stroke-linecap="round">
+                  <g transform="translate(190 22)"><path class="c-heat" style="--d:.5s" d="M0 0 q-7 -8 0 -16" stroke="#fb923c"/></g>
+                  <g transform="translate(250 22)"><path class="c-heat" style="--d:.9s" d="M0 0 q-7 -8 0 -16" stroke="#f87171"/></g>
+                </g>
+                <text x="355" y="110" text-anchor="middle" font-size="13" font-weight="800" fill="#f87171" font-family="Plus Jakarta Sans, sans-serif">45 FPS</text>
+                <text x="386" y="146" text-anchor="middle" font-size="11" font-weight="800" fill="#fff" class="c-blink" font-family="Plus Jakarta Sans, sans-serif">LAG…</text>
+                <g transform="translate(84 62)"><g class="mark" style="--d:2.2s"><use href="#care-x"/></g></g>
+              </g>
+              <g class="pB">
+                <text x="355" y="110" text-anchor="middle" font-size="13" font-weight="800" fill="#4ade80" font-family="Plus Jakarta Sans, sans-serif">144 FPS</text>
+                <g transform="translate(84 62)"><g class="mark" style="--d:4.4s"><use href="#care-ok"/></g></g>
+              </g>
+              <g class="c-air" stroke="#bfdbfe" stroke-opacity=".8" stroke-width="5" fill="none" stroke-linecap="round" filter="url(#care-soft)">
+                <path d="M40 110 q40 -10 80 0"/><path d="M24 138 q50 -12 100 0"/><path d="M40 166 q40 -10 80 0"/>
+              </g>
+            </svg>
+            <div class="care-cap">
+              <span class="care-num">Tip 6</span>
+              <h3>Gaming PC lagging or running hot?</h3>
+              <p lang="ta">கேமிங் PC-யை தூசி சுத்தம் செய்தால் சூடு குறையும், FPS கூடும்</p>
+              <a href="contact.html" data-wa="Hi LSC, I want to service / upgrade my gaming PC." class="btn btn-wa btn-sm care-cta"><i data-wa-icon></i>Book gaming PC service</a>
+            </div>
+          </div>
+
+          <!-- TIP 7: TN government laptop upgrade -->
+          <div class="care-scene" aria-hidden="true">
+            <svg class="care-art" viewBox="0 0 480 270" role="img" aria-label="A slow government laptop with an old hard disk keeps loading; after an SSD upgrade it boots in seconds">
+              <use href="#care-desk" y="217"/>
+              <g transform="translate(276 200) scale(1.05)"><use href="#care-lap"/></g>
+              <text x="276" y="112" text-anchor="middle" font-size="10" font-weight="700" fill="#cbd5e1" letter-spacing="1" font-family="Plus Jakarta Sans, sans-serif">TN GOVT LAPTOP</text>
+              <ellipse cx="96" cy="244" rx="58" ry="4" fill="#000" opacity=".55" filter="url(#care-soft)"/>
+              <g class="pA">
+                <g transform="translate(276 142)">
+                  <circle r="16" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="5"/>
+                  <circle class="c-spinner" r="16" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="26 75" stroke-linecap="round"/>
+                </g>
+                <text x="276" y="176" text-anchor="middle" font-size="10" font-weight="600" fill="#fca5a5" font-family="Plus Jakarta Sans, sans-serif">Loading… very slow</text>
+                <!-- old hard disk -->
+                <rect x="44" y="186" width="104" height="56" rx="5" fill="url(#care-metal)"/>
+                <rect x="44" y="186" width="104" height="56" rx="5" fill="none" stroke="#fff" stroke-opacity=".4"/>
+                <g transform="translate(82 214)">
+                  <g class="c-spinner">
+                    <circle r="22" fill="url(#care-platter)"/>
+                    <path d="M-16 -8 A18 18 0 0 1 4 -18" stroke="#fff" stroke-opacity=".7" stroke-width="2" fill="none"/>
+                  </g>
+                  <circle r="5" fill="#64748b"/>
+                </g>
+                <path d="M138 196 L106 210" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+                <circle cx="138" cy="196" r="5" fill="#475569"/>
+                <text x="132" y="236" text-anchor="middle" font-size="9" font-weight="800" fill="#1f2937" font-family="sans-serif">HDD</text>
+                <g transform="translate(420 62)"><g class="mark" style="--d:2.2s"><use href="#care-x"/></g></g>
+              </g>
+              <g class="pB">
+                <g class="c-slide">
+                  <rect x="44" y="204" width="104" height="38" rx="5" fill="#0f172a" stroke="#334155"/>
+                  <rect x="52" y="211" width="62" height="24" rx="2" fill="#e2e8f0"/>
+                  <text x="83" y="227" text-anchor="middle" font-size="11" font-weight="800" fill="#0f172a" font-family="Plus Jakarta Sans, sans-serif">SSD</text>
+                  <circle cx="134" cy="223" r="3.5" fill="#22c55e" filter="url(#care-glow)"/>
+                </g>
+                <g transform="translate(276 140)"><g class="mark" style="--d:4s"><circle r="16" fill="url(#care-green)"/><path d="M-7 0 L-2 5 L8 -5" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+                <text x="276" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="#86efac" font-family="Plus Jakarta Sans, sans-serif">Boots in seconds</text>
+                <g transform="translate(420 62)"><g class="mark" style="--d:4.6s"><use href="#care-ok"/></g></g>
+              </g>
+            </svg>
+            <div class="care-cap">
+              <span class="care-num">Tip 7</span>
+              <h3>Govt laptop running slow?</h3>
+              <p lang="ta">அரசு லேப்டாப் ஸ்லோவா இருக்கா? SSD, RAM போட்டா வேகமாகும்</p>
+              <a href="contact.html" data-wa="Hi LSC, I have a TN Government laptop. It is very slow – can you upgrade it?" class="btn btn-wa btn-sm care-cta"><i data-wa-icon></i>Upgrade my laptop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="care-controls">
+          <span class="care-count" aria-live="polite">Tip 1 of 7</span>
+          <div class="flex gap-2">
+            <button type="button" class="care-btn" data-care-prev aria-label="Previous tip">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="care-btn" data-care-toggle aria-label="Pause tips">
+              <svg class="i-pause" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+              <svg class="i-play" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>
+            </button>
+            <button type="button" class="care-btn" data-care-next aria-label="Next tip">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <!-- brand marquee -->
+    <div class="max-w-6xl mx-auto px-5 pb-16">
+      <p class="text-center text-xs font-bold uppercase tracking-[0.2em] text-slate-500 mb-6">We repair every major laptop brand</p>
+      <div class="marquee" aria-label="Dell, HP, Lenovo, ASUS, Acer, Apple MacBook, MSI, Samsung">
+        <div class="marquee-track" aria-hidden="true">
+          <span>Dell</span><span>HP</span><span>Lenovo</span><span>ASUS</span><span>Acer</span><span>Apple MacBook</span><span>MSI</span><span>Samsung</span>
+          <span>Dell</span><span>HP</span><span>Lenovo</span><span>ASUS</span><span>Acer</span><span>Apple MacBook</span><span>MSI</span><span>Samsung</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMON PROBLEMS (bento) -->
+  <section id="fix" class="py-24 md:py-28">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <span class="eyebrow mb-4">What we fix</span>
+          <h2 class="h-section mt-3">What's wrong with your laptop?</h2>
+        </div>
+        <p class="lead max-w-sm">Tap a problem to send it to us on WhatsApp – we'll reply with an estimate.</p>
+      </div>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:auto-rows-[190px]">
+        <a href="contact.html" data-wa="Hi LSC, my laptop screen is broken / has lines. Please share the price." class="card card-hover col-span-2 lg:row-span-2 p-8 flex flex-col justify-between overflow-hidden relative !bg-[#0B1224] !border-white/5 text-white">
+          <div class="absolute -right-16 -top-16 w-72 h-72 rounded-full bg-blue-600/30 blur-3xl"></div>
+          <div class="icon-box relative" style="background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.15); color: #fff;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+          <div class="relative">
+            <h3 class="text-3xl font-extrabold tracking-tight mb-2">Broken screen</h3>
+            <p class="text-slate-300 max-w-sm mb-5">Cracked glass, lines, flicker or no display. HD, FHD and touch panels for most models.</p>
+            <span class="inline-flex items-center gap-2 text-sm font-bold text-emerald-300">Ask on WhatsApp →</span>
+          </div>
+        </a>
+        <a href="contact.html" data-wa="Hi LSC, my laptop is very slow. I want an SSD / RAM upgrade." class="card card-hover col-span-2 p-7 flex items-center gap-6 overflow-hidden relative !bg-gradient-to-br !from-indigo-50 !to-sky-50 !border-indigo-100">
+          <div class="icon-box shrink-0 !w-14 !h-14 !bg-white"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14l4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg></div>
+          <div>
+            <h3 class="text-2xl font-extrabold tracking-tight mb-1">Laptop is slow?</h3>
+            <p class="text-slate-600">SSD &amp; RAM upgrade – boots in seconds, not minutes. Your files are copied over.</p>
+          </div>
+        </a>
+        <a href="contact.html" data-wa="Hi LSC, my laptop battery is draining fast / not charging. Please help." class="card card-hover p-6 flex flex-col justify-between">
+          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="16" height="10" rx="2"/><path d="M22 11v2M10 9l-2 3h4l-2 3"/></svg></div>
+          <div><h3 class="font-bold text-lg">Battery / charging</h3><p class="text-sm text-slate-500">Drains fast, not charging</p></div>
+        </a>
+        <a href="contact.html" data-wa="Hi LSC, my laptop is not turning on. Please check." class="card card-hover p-6 flex flex-col justify-between">
+          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.77.04"/></svg></div>
+          <div><h3 class="font-bold text-lg">Not turning on</h3><p class="text-sm text-slate-500">Dead, no power, restarts</p></div>
+        </a>
+        <a href="contact.html" data-wa="Hi LSC, some keys on my laptop keyboard are not working." class="card card-hover p-6 flex flex-col justify-between">
+          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/></svg></div>
+          <div><h3 class="font-bold text-lg">Keyboard issue</h3><p class="text-sm text-slate-500">Keys stuck or not typing</p></div>
+        </a>
+        <a href="contact.html" data-wa="Hi LSC, my laptop is overheating and the fan is noisy." class="card card-hover p-6 flex flex-col justify-between">
+          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg></div>
+          <div><h3 class="font-bold text-lg">Overheating</h3><p class="text-sm text-slate-500">Fan noise, auto shutdown</p></div>
+        </a>
+        <a href="contact.html" data-wa="Hi LSC, I need Windows installation / software support for my laptop." class="card card-hover p-6 flex flex-col justify-between">
+          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div>
+          <div><h3 class="font-bold text-lg">Windows / software</h3><p class="text-sm text-slate-500">OS install, virus, drivers</p></div>
+        </a>
+        <a href="contact.html" data-wa="Hi LSC, I spilled water on my laptop. What should I do?" class="card card-hover p-6 flex flex-col justify-between">
+          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7l5.7 5.7a8 8 0 1 1-11.4 0z"/></svg></div>
+          <div><h3 class="font-bold text-lg">Liquid spill</h3><p class="text-sm text-slate-500">Water, tea, coffee damage</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- YOUTUBE -->
+  <section class="py-24 md:py-28 bg-[#F6F8FC] border-y border-[#E6EBF2]">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <span class="eyebrow !text-red-600 mb-4">LSC on YouTube</span>
+          <h2 class="h-section mt-3 mb-3">Latest from our channel</h2>
+          <p class="lead">Laptop &amp; PC tips in Tamil: repair videos, buying guides and honest comparisons. New videos almost every day.</p>
+        </div>
+        <div class="flex flex-col items-start md:items-end gap-3 shrink-0">
+          <div data-yt-subscribe class="min-h-[24px]"></div>
+          <div class="flex flex-wrap gap-2">
+            <a href="https://www.youtube.com/@LSC-Laptop-Service?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-yt">Subscribe on YouTube</a>
+            <a href="https://www.youtube.com/@LSC-Laptop-Service/videos" target="_blank" rel="noopener" class="btn btn-outline">View all videos</a>
+          </div>
+        </div>
+      </div>
+      <div data-yt-videos data-count="6" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="py-24 md:py-28">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="eyebrow mb-4">Reviews</span>
+        <h2 class="h-section mt-3 mb-4">Loved by our customers</h2>
+        <div class="inline-flex items-center gap-2 card !rounded-full px-4 py-2 text-sm"><span class="text-amber-400 tracking-wider">★★★★★</span><strong>5.0</strong><span class="text-slate-500">on Google</span></div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-5">
+        <figure class="card p-8 flex flex-col">
+          <svg class="w-9 h-9 text-indigo-200 mb-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.5 6C6.5 6 4 8.5 4 11.5V18h6v-6H7c0-1.7 1.3-3 3-3V6h-.5zm10 0c-3 0-5.5 2.5-5.5 5.5V18h6v-6h-3c0-1.7 1.3-3 3-3V6h-.5z"/></svg>
+          <blockquote class="text-slate-700 leading-relaxed mb-7 flex-1">"Had a great experience. The staff was friendly and helpful. Prices were reasonable. Customer service was excellent. Highly recommend!"</blockquote>
+          <figcaption class="flex items-center gap-3"><span class="w-11 h-11 rounded-full bg-blue-500 text-white font-bold text-sm flex items-center justify-center">NC</span><span><span class="block font-bold text-sm">Neashiya Chandrasekaran</span><span class="text-xs text-slate-400">Google review · ★★★★★</span></span></figcaption>
+        </figure>
+        <figure class="card p-8 flex flex-col">
+          <svg class="w-9 h-9 text-indigo-200 mb-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.5 6C6.5 6 4 8.5 4 11.5V18h6v-6H7c0-1.7 1.3-3 3-3V6h-.5zm10 0c-3 0-5.5 2.5-5.5 5.5V18h6v-6h-3c0-1.7 1.3-3 3-3V6h-.5z"/></svg>
+          <blockquote class="text-slate-700 leading-relaxed mb-7 flex-1">"Went for software installation – done very quickly! Prompt, genuine service, very affordable. Thank you for the excellent service!"</blockquote>
+          <figcaption class="flex items-center gap-3"><span class="w-11 h-11 rounded-full bg-emerald-500 text-white font-bold text-sm flex items-center justify-center">SG</span><span><span class="block font-bold text-sm">Sakthivel Ganesan</span><span class="text-xs text-slate-400">Google review · ★★★★★</span></span></figcaption>
+        </figure>
+        <figure class="card p-8 flex flex-col">
+          <svg class="w-9 h-9 text-indigo-200 mb-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.5 6C6.5 6 4 8.5 4 11.5V18h6v-6H7c0-1.7 1.3-3 3-3V6h-.5zm10 0c-3 0-5.5 2.5-5.5 5.5V18h6v-6h-3c0-1.7 1.3-3 3-3V6h-.5z"/></svg>
+          <blockquote class="text-slate-700 leading-relaxed mb-7 flex-1">"Visited for SSD upgrade. Done within time. Great hospitality. Performance enhanced and thermals are better. Everything works fine!"</blockquote>
+          <figcaption class="flex items-center gap-3"><span class="w-11 h-11 rounded-full bg-violet-500 text-white font-bold text-sm flex items-center justify-center">SK</span><span><span class="block font-bold text-sm">Sriram Karthikeyan</span><span class="text-xs text-slate-400">Google review · ★★★★★</span></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="pb-24 md:pb-28">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="cta-panel px-8 py-16 md:px-16 md:py-20 grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-8">
+          <h2 class="h-section mb-4">Send us your laptop problem now</h2>
+          <p class="text-lg text-blue-100 max-w-xl">Message us on WhatsApp with your laptop model and the issue. We'll reply with an estimate – usually within minutes during shop hours.</p>
+        </div>
+        <div class="lg:col-span-4 flex flex-col gap-3 lg:items-end">
+          <a href="contact.html" data-wa class="btn btn-wa btn-lg"><i data-wa-icon></i>Contact Us on WhatsApp</a>
+          <a href="contact.html" class="btn btn-ghost">Shop location &amp; hours →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="js/site.js"></script>
+  <script src="js/care.js"></script>
+  <script src="js/intro.js"></script>
+</body>
+</html>
